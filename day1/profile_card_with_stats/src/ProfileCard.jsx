@@ -19,22 +19,22 @@ function ProfileCard() {
             </div>
             <div className="flex justify-around mx-5 my-8">
                 <div className="text-center shadow-lg px-5 py-3">
-                    <p className="text-2xl font-bold text-naija-green">10k</p>
+                    <p className="text-2xl font-bold text-green-500">10k</p>
                     <p className="text-xs text-gray-600 uppercase">Followers</p>
                 </div>
                 <div className="text-center shadow-lg px-5 py-3">
-                    <p className="text-2xl font-bold text-naija-green">200k</p>
+                    <p className="text-2xl font-bold text-green-500">200k</p>
                     <p className="text-xs text-gray-600 uppercase">Posts</p>
                 </div>
                 <div className="text-center shadow-lg px-5 py-3">
-                    <p className="text-2xl font-bold text-naija-green">1M</p>
+                    <p className="text-2xl font-bold text-green-500">1M</p>
                     <p className="text-xs text-gray-600 uppercase">Likes</p>
                 </div>
             </div>
             <div className="text-center mx-5 mb-5">
                 <p>I'm an intense AI Developer focused on building smart and scalable AI powered apps to solve real world problems.</p>
             </div>
-            <div className="flex justify-center my-15">
+            <div className="flex justify-center mt-8 mb-2">
                 <button className="px-15 py-5 bg-green-500 text-white font-bold shadow-lg rounded-lg">Follow </button>
             </div>
            

@@ -6,7 +6,7 @@ function App() {
 
 
   return (
-    <div className='max-h-screen p-20'>
+    <div className='max-h-screen p-2'>
       <ProfileCard/>
     </div>
   )
