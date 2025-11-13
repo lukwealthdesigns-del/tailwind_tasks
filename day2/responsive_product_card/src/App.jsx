@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import ResponsiveNav from '../../responsive_navbar/src/ResponsiveNav';
+import ResponsiveProductGrid from './ResponsiveProductGrid';
 
 import './App.css'
 
@@ -8,7 +8,7 @@ function App() {
 
   return (
     <div>
-      <ResponsiveNav/>
+      <ResponsiveProductGrid/>
     </div>
   )
 }
